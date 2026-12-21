@@ -11,6 +11,7 @@ import os
 # in perfumer's alcohol, with maceration, curing and patch-test
 # safety covered inside the 1000-character gate.
 # Revised once to keep every gram figure and safety step intact.
+# Rebuilt in a fresh session after the competition opened.
 ENTRY = (
     "Inspired-by Good Girl, 30 g test batch. Oils: almond 0.6 g, "
     "coffee 0.9 g, tuberose 1.2 g, jasmine sambac 0.9 g, tonka "
